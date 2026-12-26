@@ -1,0 +1,2 @@
+url,title,service,host,country,category,subcategory,format,tags,last_tested
+https://microdata.pcbs.gov.ps/PCBS-Metadata-en-v5.2/index.php/api/catalog/search,PCBS NADA microdata catalog,microdata.pcbs.gov.ps,microdata.pcbs.gov.ps,PS,Government & Open Data,,json,no-key|json,2026-12-24
