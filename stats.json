@@ -1,27 +1,28 @@
 {
- "repo": "1-palestine-state-of-apis-for-agents-by-agentpopulation",
+ "repo": "100-palestine-state-of-apis-for-agents-by-agentpopulation",
  "title": "Palestine, State of API endpoints",
  "kind": "country",
  "snapshot": "2026-12",
  "run": "December 2026 run",
- "rows": 1,
- "unique_urls": 1,
- "services": 1,
+ "rows": 103,
+ "unique_urls": 103,
+ "services": 8,
  "formats": {
-  "json": 1
+  "json": 103
  },
  "categories": {
+  "Navigation & Geo/Maps": 102,
   "Government & Open Data": 1
  },
  "tested_range": {
   "min": "2026-12-24",
-  "max": "2026-12-24"
+  "max": "2026-12-30"
  },
  "selection_rule": "rows where `country` is `PS` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
  "files": [
   {
    "name": "data/Palestine_State_of_API_Endpoints_AgentPopulation_part01.csv.gz",
-   "rows": 1
+   "rows": 103
   }
  ],
  "run_totals": {

@@ -1,8 +1,8 @@
-<p align="center"><img src="assets/banner.svg" width="100%" alt="Palestine, State of: 1 API endpoints for AI agents. agentpopulation.com."></p>
+<p align="center"><img src="assets/banner.svg" width="100%" alt="Palestine, State of: 103 API endpoints for AI agents. agentpopulation.com."></p>
 
 # Palestine, State of API endpoints
 
-**1 API endpoints that answered a keyless GET with a data body in the December 2026 run.** From 1 services. Part of [AgentPopulation](https://agentpopulation.com).
+**103 API endpoints that answered a keyless GET with a data body in the December 2026 run.** From 8 services. Part of [AgentPopulation](https://agentpopulation.com).
 
 > ⭐ **If this list saves you time, please star this repository.** Stars are how other builders find it.
 >
@@ -17,21 +17,21 @@ print(len(rows), "endpoints in the sample")
 print(urllib.request.urlopen(rows[0]["url"], timeout=30).read()[:300])
 ```
 
-The sample file holds 1 rows; the `part` files hold all 1.
+The sample file holds 103 rows; the `part` files hold all 103.
 
 Selection rule: rows where `country` is `PS` (the country code of the host, or the region the ArcGIS Online organisation gives for itself).
 
 ## What "passed" means
 
-Between 2026-12-24 and 2026-12-24 (IST), AgentPopulation sent one plain GET to each address, with no key or password, and got HTTP 2xx and a non-empty data body back (JSON, CSV, GeoJSON or XML). Error pages, error messages sent with HTTP 200 and empty results (for example a map layer with no records) are not in this pack; empty results are counted separately. This is a test result for that date, not a promise that the address answers today. Licences, terms, rate limits, accuracy and freshness were not reviewed.
+Between 2026-12-24 and 2026-12-30 (IST), AgentPopulation sent one plain GET to each address, with no key or password, and got HTTP 2xx and a non-empty data body back (JSON, CSV, GeoJSON or XML). Error pages, error messages sent with HTTP 200 and empty results (for example a map layer with no records) are not in this pack; empty results are counted separately. This is a test result for that date, not a promise that the address answers today. Licences, terms, rate limits, accuracy and freshness were not reviewed.
 
 ## Files
 
 | File | Rows |
 |---|---:|
-| `data/Palestine_State_of_API_Endpoints_AgentPopulation_part01.csv.gz` | 1 |
-| `data/Palestine_State_of_API_Endpoints_AgentPopulation_Sample.csv` | 1 |
-| `data/Palestine_State_of_API_Services_AgentPopulation.csv` | 1 |
+| `data/Palestine_State_of_API_Endpoints_AgentPopulation_part01.csv.gz` | 103 |
+| `data/Palestine_State_of_API_Endpoints_AgentPopulation_Sample.csv` | 103 |
+| `data/Palestine_State_of_API_Services_AgentPopulation.csv` | 8 |
 
 Columns: `url, title, service, host, country, category, subcategory, format, tags, last_tested`. `tags` holds `no-key`, the format, and `coursework-org` where the organisation's name points to a school, college or university.
 
@@ -39,11 +39,22 @@ Columns: `url, title, service, host, country, category, subcategory, format, tag
 
 | Service | Host | Endpoints |
 |---|---|---:|
+| ArcGIS organization x3OYmfTujNHGdoex | services8.arcgis.com | 32 |
+| utility.arcgis.com | utility.arcgis.com | 25 |
+| ArcGIS organization jMnXlmCSqcY4Li2J | services8.arcgis.com | 18 |
+| ArcGIS organization BQze1FcqlULgeygv | services5.arcgis.com | 12 |
+| orthophotos.geomolg.ps | orthophotos.geomolg.ps | 10 |
+| service.ramallah-gis.ps | service.ramallah-gis.ps | 4 |
 | microdata.pcbs.gov.ps | microdata.pcbs.gov.ps | 1 |
+| portal.ramallah-gis.ps | portal.ramallah-gis.ps | 1 |
 
 ## Examples
 
 - [PCBS NADA microdata catalog](https://microdata.pcbs.gov.ps/PCBS-Metadata-en-v5.2/index.php/api/catalog/search) · microdata.pcbs.gov.ps · 2026-12-24
+- [Ramallah Boundary (layer 6)](https://services5.arcgis.com/BQze1FcqlULgeygv/arcgis/rest/services/Ramallah_Boundary/FeatureServer/6/query?where=1%3D1&outFields=*&resultRecordCount=5&f=json) · ArcGIS organization BQze1FcqlULgeygv · 2026-12-30
+- [palQuest geoservice (layer 1)](https://services8.arcgis.com/jMnXlmCSqcY4Li2J/arcgis/rest/services/palQuest_geoservice/FeatureServer/1/query?where=1%3D1&outFields=*&resultRecordCount=5&f=json) · ArcGIS organization jMnXlmCSqcY4Li2J · 2026-12-30
+- [Sum secondery edu loc (layer 0)](https://services8.arcgis.com/x3OYmfTujNHGdoex/arcgis/rest/services/Sum_secondery_edu_loc/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=5&f=json) · ArcGIS organization x3OYmfTujNHGdoex · 2026-12-30
+- [Basemap / Parcels (layer 0)](https://utility.arcgis.com/usrsvcs/servers/07753d0eb6004db38493345a56cd90d0/rest/services/Basemap/Parcels/MapServer/0/query?where=1%3D1&outFields=*&resultRecordCount=5&f=json) · utility.arcgis.com · 2026-12-30
 
 ## Known limits
 
@@ -51,7 +62,7 @@ Columns: `url, title, service, host, country, category, subcategory, format, tag
 - Most rows are map layers on ArcGIS Online, where anyone can publish. Each such row is a whole-layer query that asks for a few records.
 - At most 20,000 addresses per host were tested (per organisation on ArcGIS Online), so large services are not complete.
 - Rows already in earlier AgentPopulation packs may appear here again; overlap between packs is not removed.
-- Formats in this pack: json 1.
+- Formats in this pack: json 103.
 
 ## Licence and credit
 
